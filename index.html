@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Loading...</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; padding-top:50px;">
+
+<h2>Preparing your access...</h2>
+
+<div style="width:80%; margin:auto; background:#ddd;">
+  <div style="width:70%; height:20px; background:#28a745;"></div>
+</div>
+
+<p>Please wait a moment...</p>
+
+<button onclick="goLink()" style="margin-top:20px; padding:15px; font-size:18px; cursor:pointer;">
+Click here if nothing happens
+</button>
+
+<script>
+var links = [
+  "https://direct-link.net/1136358/teMFZhmX43jF",
+  "https://link-hub.net/1136358/Fuc7oHnL4VZp",
+  "https://shrinkme.io/st?api=e31abd41641c180533d5c60d3bfe33519c1f0cdf&url=https://google.com",
+  "http://ouo.io/qs/OYkMveTn?s=https://google.com"
+];
+
+var chosen = links[Math.floor(Math.random() * links.length)];
+
+function goLink() {
+  window.location.href = chosen;
+}
+
+var delay = Math.floor(Math.random() * 2000) + 2000;
+
+setTimeout(function(){
+  window.location.href = chosen;
+}, delay);
+
+</script>
+
+</body>
+</html>
